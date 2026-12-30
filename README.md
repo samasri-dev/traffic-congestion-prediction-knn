@@ -19,8 +19,8 @@ the metrics, charts and predictions.
 ## Results
 Test accuracy: **83.48%** (baseline 33.49%), K = 17, on 8,113 unseen hours.
 
-![Traffic by hour](images/traffic_by_hour.png)
-![Confusion matrix](images/confusion_matrix.png)
+[Traffic by hour](traffic_by_hour.png)
+[Confusion matrix](confusion_matrix.png)
 
 ## What you need
 - Python 3.9 or newer (https://www.python.org/downloads/)
